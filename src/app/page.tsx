@@ -238,7 +238,7 @@ export default function Home() {
         </p>
 
         <p className="leading-relaxed mb-4">
-          I studied CS at Cornell. While there, I founded{" "}
+          I studied CS and English at Cornell. While there, I founded{" "}
           <a
             className="hyperlink"
             href="https://cornell-aia.org/"
