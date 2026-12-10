@@ -162,25 +162,7 @@ export default function Home() {
         </ul>
 
         <p className="leading-relaxed mb-4">
-          Previously, I was a{" "}
-          <a
-            className="hyperlink"
-            href="https://www.matsprogram.org/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            MATS
-          </a>{" "}
-          Fellow under Alex Turner, working on{" "}
-          <a
-            className="hyperlink"
-            href="https://turntrout.com/eval-cooperation"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            training mitigations for evaluation gaming
-          </a>
-          . I also researched verification at{" "}
+          Previously, I researched compute verification at{" "}
           <a
             className="hyperlink"
             href="https://saif.org/"
@@ -188,6 +170,24 @@ export default function Home() {
             rel="noopener noreferrer"
           >
             Safe AI Forum
+          </a>
+          . I was also a technical researcher, focusing on{" "}
+          <a
+            className="hyperlink"
+            href="https://turntrout.com/eval-cooperation"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            evaluation gaming mitigations
+          </a>{" "}
+          at{" "}
+          <a
+            className="hyperlink"
+            href="https://www.matsprogram.org/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            MATS
           </a>
           ,{" "}
           <a
@@ -238,25 +238,7 @@ export default function Home() {
         </p>
 
         <p className="leading-relaxed mb-4">
-          I studied CS at Cornell as a{" "}
-          <a
-            className="hyperlink"
-            href="https://milstein-program.as.cornell.edu/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Milstein
-          </a>{" "}
-          and{" "}
-          <a
-            className="hyperlink"
-            href="https://telluridehouse.org/main/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Telluride
-          </a>{" "}
-          scholar. While there, I founded{" "}
+          I studied CS at Cornell. While there, I founded{" "}
           <a
             className="hyperlink"
             href="https://cornell-aia.org/"
