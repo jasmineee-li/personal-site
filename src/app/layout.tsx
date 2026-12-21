@@ -11,13 +11,6 @@ const geistSans = localFont({
   weight: "100 900",
 });
 
-// Self-hosted (latin subset, variable weight) so the build does not
-// depend on fetching from Google Fonts.
-const spaceGrotesk = localFont({
-  src: "./fonts/SpaceGroteskVF.woff2",
-  variable: "--font-space-grotesk",
-  weight: "300 700",
-});
 
 export const metadata: Metadata = {
   title: "Jasmine Li",
@@ -43,7 +36,7 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className={`${geistSans.variable} ${spaceGrotesk.variable} antialiased`}>
+      <body className={`${geistSans.variable} antialiased`}>
         <div className="flex flex-col min-h-screen relative">
           <WarmAmbience />
           <SiteHeader />

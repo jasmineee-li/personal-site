@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import "./SiteHeader.css";
 
 const navLinks = [
+  { href: "/", label: "home" },
   { href: "/work", label: "work" },
   { href: "/resume", label: "resume" },
 ];
@@ -35,7 +36,9 @@ const SiteHeader = () => {
       <nav className="site-header-nav" aria-label="Main">
         {navLinks.map((link) => {
           const active =
-            pathname === link.href || pathname.startsWith(link.href + "/");
+            link.href === "/"
+              ? pathname === "/"
+              : pathname === link.href || pathname.startsWith(link.href + "/");
           return (
             <Link
               key={link.href}
@@ -46,15 +49,15 @@ const SiteHeader = () => {
             </Link>
           );
         })}
-        <button
-          type="button"
-          className="site-header-theme"
-          onClick={toggleTheme}
-          aria-label={`Switch to ${theme === "light" ? "dark" : "light"} mode`}
-        >
-          {theme === "light" ? "☾" : "☀"}
-        </button>
       </nav>
+      <button
+        type="button"
+        className="site-header-theme"
+        onClick={toggleTheme}
+        aria-label={`Switch to ${theme === "light" ? "dark" : "light"} mode`}
+      >
+        ◐
+      </button>
     </header>
   );
 };

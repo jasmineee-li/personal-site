@@ -1,22 +1,23 @@
-/* Minimal text-link header: name on the left, small links on the right. */
+/* Centered header: big name, then a row of small text links beneath it. */
 .site-header {
   display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  flex-wrap: wrap;
-  gap: 0.5rem 1.5rem;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
   max-width: 720px;
   margin: 0 auto;
   padding: 5rem 1.5rem 0;
   width: 100%;
   position: relative;
   z-index: 1;
+  text-align: center;
 }
 
 .site-header-name {
-  font-family: var(--font-space-grotesk), "Space Grotesk", sans-serif;
-  font-weight: 500;
-  letter-spacing: -0.01em;
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
   color: var(--foreground);
   text-decoration: none;
 }
@@ -27,14 +28,16 @@
 
 .site-header-nav {
   display: flex;
-  align-items: baseline;
-  gap: 1.25rem;
-  font-size: 0.9375rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  font-size: 1rem;
 }
 
 .site-header-link {
   color: var(--text-secondary);
   text-decoration: none;
+  padding-bottom: 1px;
   border-bottom: 1px solid transparent;
   transition: color 0.2s ease, border-color 0.2s ease;
 }
@@ -45,26 +48,37 @@
 
 .site-header-link.active {
   color: var(--foreground);
-  border-bottom-color: var(--accent);
+  border-bottom-color: var(--foreground);
 }
 
+/* Theme toggle sits quietly in the top-right corner of the viewport. */
 .site-header-theme {
+  position: fixed;
+  top: 1rem;
+  right: 1.25rem;
   background: none;
   border: none;
   padding: 0;
   cursor: pointer;
   color: var(--text-secondary);
-  font-size: 0.9375rem;
+  font-size: 1rem;
   line-height: 1;
-  transition: color 0.2s ease;
+  opacity: 0.6;
+  transition: opacity 0.2s ease, color 0.2s ease;
+  z-index: 2;
 }
 
 .site-header-theme:hover {
+  opacity: 1;
   color: var(--accent);
 }
 
 @media (max-width: 640px) {
   .site-header {
     padding-top: 3.5rem;
+  }
+
+  .site-header-name {
+    font-size: 1.75rem;
   }
 }

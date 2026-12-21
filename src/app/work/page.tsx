@@ -3,8 +3,6 @@ import BlogList from "../components/BlogList";
 export default function Projects() {
   return (
     <div className="py-12 sm:py-16">
-      <h2 className="text-xl font-bold mb-4 accent-font">Overview</h2>
-
       <div className="mb-10 space-y-4 leading-relaxed">
         <p>
           I currently focus on technical and international governance of

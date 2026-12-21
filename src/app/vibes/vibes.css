@@ -59,7 +59,7 @@
 
 .vibe-quote-attribution {
   margin-top: 0.9rem;
-  font-family: var(--font-space-grotesk), "Space Grotesk", sans-serif;
+  font-family: var(--font-heading);
   font-size: 0.82rem;
   letter-spacing: -0.01em;
   color: var(--text-secondary);
@@ -109,7 +109,7 @@
 }
 
 .vibe-video-title {
-  font-family: var(--font-space-grotesk), "Space Grotesk", sans-serif;
+  font-family: var(--font-heading);
   font-size: 0.92rem;
   letter-spacing: -0.01em;
 }
