@@ -49,15 +49,25 @@ const SiteHeader = () => {
             </Link>
           );
         })}
+        <button
+          type="button"
+          className="site-header-link site-header-theme"
+          onClick={toggleTheme}
+          aria-label={`Switch to ${theme === "light" ? "dark" : "light"} mode`}
+          title={`Switch to ${theme === "light" ? "dark" : "light"} mode`}
+        >
+          <svg
+            className="site-header-theme-icon"
+            viewBox="0 0 16 16"
+            width="13"
+            height="13"
+            aria-hidden="true"
+          >
+            <circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" strokeWidth="1.2" />
+            <path d="M8 1.5a6.5 6.5 0 0 0 0 13z" fill="currentColor" />
+          </svg>
+        </button>
       </nav>
-      <button
-        type="button"
-        className="site-header-theme"
-        onClick={toggleTheme}
-        aria-label={`Switch to ${theme === "light" ? "dark" : "light"} mode`}
-      >
-        ◐
-      </button>
     </header>
   );
 };

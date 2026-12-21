@@ -51,26 +51,21 @@
   border-bottom-color: var(--foreground);
 }
 
-/* Theme toggle sits quietly in the top-right corner of the viewport. */
+/* Theme toggle sits in the nav row as a fourth item. */
 .site-header-theme {
-  position: fixed;
-  top: 1rem;
-  right: 1.25rem;
   background: none;
   border: none;
-  padding: 0;
+  border-bottom: 1px solid transparent;
+  font: inherit;
   cursor: pointer;
-  color: var(--text-secondary);
-  font-size: 1rem;
-  line-height: 1;
-  opacity: 0.6;
-  transition: opacity 0.2s ease, color 0.2s ease;
-  z-index: 2;
+  line-height: inherit;
+  display: inline-flex;
+  align-items: center;
 }
 
-.site-header-theme:hover {
-  opacity: 1;
-  color: var(--accent);
+.site-header-theme-icon {
+  display: block;
+  margin-top: 1px;
 }
 
 @media (max-width: 640px) {
