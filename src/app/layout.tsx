@@ -39,7 +39,7 @@ export default function RootLayout({
       <head>
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){var t=localStorage.getItem('theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme:dark)').matches)){document.documentElement.setAttribute('data-theme','dark')}})()`,
+            __html: `(function(){if(localStorage.getItem('theme')==='dark'){document.documentElement.setAttribute('data-theme','dark')}})()`,
           }}
         />
       </head>
