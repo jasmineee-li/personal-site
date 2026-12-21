@@ -59,3 +59,7 @@ a.entry-title:hover {
 .entry-venue {
   white-space: nowrap;
 }
+
+.entry-me {
+  font-weight: 700;
+}

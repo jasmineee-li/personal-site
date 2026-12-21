@@ -205,9 +205,23 @@ const inPreparation: Paper[] = [
     ],
     venue: "Forthcoming",
     year: 2027,
-    note: "Co-lead; lead author of the Verification section.",
   },
 ];
+
+const isMe = (author: string) => author.startsWith("Jasmine Li");
+
+function Authors({ authors }: { authors: string[] }) {
+  return (
+    <>
+      {authors.map((a, i) => (
+        <span key={i}>
+          {isMe(a) ? <span className="entry-me">{a}</span> : a}
+          {i < authors.length - 1 ? ", " : ""}
+        </span>
+      ))}
+    </>
+  );
+}
 
 const ext = (href: string) =>
   href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {};
@@ -233,11 +247,13 @@ function PaperEntry({ paper }: { paper: Paper }) {
       ) : (
         <span className="entry-title">{paper.title}</span>
       )}
-      <p className="entry-meta">{paper.authors.join(", ")}</p>
+      <p className="entry-meta">
+        <Authors authors={paper.authors} />
+      </p>
       <p className="entry-meta entry-line">
         {metaParts.map((part, i) => (
           <span key={i}>
-            {i > 0 ? <span className="entry-sep">·</span> : null}
+            {i > 0 ? <span className="entry-sep">/</span> : null}
             {part}
           </span>
         ))}

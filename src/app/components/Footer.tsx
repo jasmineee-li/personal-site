@@ -16,7 +16,7 @@ const Footer = () => {
     <footer className="site-footer">
       {links.map((l, i) => (
         <span key={l.href}>
-          {i > 0 ? <span className="site-footer-sep">·</span> : null}
+          {i > 0 ? <span className="site-footer-sep">/</span> : null}
           <a href={l.href} target="_blank" rel="noopener noreferrer">
             {l.label}
           </a>
