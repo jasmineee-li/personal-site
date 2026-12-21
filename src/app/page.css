@@ -14,19 +14,3 @@
     font-size: 1.25rem !important; /* 20px */
   }
 }
-
-/* Recent writing */
-.writing-heading {
-  font-size: 1.5rem;
-  color: var(--accent);
-}
-
-.writing-all-link {
-  font-size: 0.875rem;
-  color: var(--text-secondary);
-  transition: color 0.2s ease;
-}
-
-.writing-all-link:hover {
-  color: var(--link-hover);
-}

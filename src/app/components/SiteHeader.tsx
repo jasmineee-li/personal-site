@@ -31,7 +31,7 @@ const SiteHeader = () => {
   return (
     <header className="site-header">
       <Link href="/" className="site-header-name">
-        Jasmine Li
+        Jasmine Li / 李心泽
       </Link>
       <nav className="site-header-nav" aria-label="Main">
         {navLinks.map((link) => {

@@ -3,7 +3,6 @@ import "./page.css";
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import BlogList from "./components/BlogList";
 
 const footnotes = [
   {
@@ -263,17 +262,6 @@ export default function Home() {
           </span>
           )!
         </p>
-
-        {/* Recent writing */}
-        <div className="mt-12 sm:mt-16 border-t border-gray-200 pt-8">
-          <div className="flex justify-between items-baseline mb-5 flex-wrap gap-3">
-            <h2 className="writing-heading accent-font">Recent writing</h2>
-            <Link href="/work#blog" className="writing-all-link">
-              All posts →
-            </Link>
-          </div>
-          <BlogList limit={3} />
-        </div>
       </div>
 
       {/* Sidebar with Footnotes */}
