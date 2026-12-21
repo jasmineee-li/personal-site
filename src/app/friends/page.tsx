@@ -39,7 +39,7 @@ function Persimmon() {
 
 export default function Friends() {
   return (
-    <div className="py-12 sm:py-16">
+    <div className="pt-6 pb-12 sm:pt-8 sm:pb-16">
       <h1 className="text-xl font-medium mb-2 accent-font">Friends</h1>
       <p className="mb-10 text-gray-500 italic">work in progress :)</p>
 

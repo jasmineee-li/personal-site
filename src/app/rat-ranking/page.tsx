@@ -161,14 +161,14 @@ export default function RatRanking() {
 
   if (loading) {
     return (
-      <div className="py-12 sm:py-16">
+      <div className="pt-6 pb-12 sm:pt-8 sm:pb-16">
         <p className="rr-loading">Loading the rankings...</p>
       </div>
     );
   }
 
   return (
-    <div className="py-12 sm:py-16">
+    <div className="pt-6 pb-12 sm:pt-8 sm:pb-16">
       <h1 className="rr-wordart">The Definitive Rat Ranking</h1>
       <p className="rr-subtitle">
         words &amp; phrases, ranked by the people

@@ -2,7 +2,6 @@
 import "./page.css";
 import { useState } from "react";
 import Image from "next/image";
-import Link from "next/link";
 
 const footnotes = [
   {
@@ -65,23 +64,35 @@ export default function Home() {
   };
 
   return (
-    <div className="py-12 sm:py-16 content-with-sidebar">
+    <div className="pt-6 pb-12 sm:pt-8 sm:pb-16 content-with-sidebar">
       {/* Main Content */}
       <div className="main-content-area">
-        <p className="leading-relaxed mb-4">Hi, I&apos;m Jasmine!</p>
-        <p className="leading-relaxed mb-2">I work on AI governance. Currently:</p>
+        <p className="leading-relaxed mb-4">
+          Hi, I&apos;m Jasmine! I work on AI governance.
+        </p>
+
+        <p className="leading-relaxed mb-2">Currently:</p>
         <ul className="list-disc pl-6 mb-4 space-y-2 leading-relaxed">
           <li>
-            Research Affiliate at{" "}
+            Researching compute verification,{" "}
             <a
               className="hyperlink"
-              href="https://www.safer-ai.org/"
+              href="https://automatedauditing.ai/"
               target="_blank"
               rel="noopener noreferrer"
             >
-              SaferAI
+              automated auditing
             </a>
-            ;
+            , and{" "}
+            <a
+              className="hyperlink"
+              href="https://www.safer-ai.org/research/glm-5-2-evaluation-report"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              AI evaluations
+            </a>
+            .
           </li>
           <li>
             Writing about AI &amp; China at{" "}
@@ -93,7 +104,7 @@ export default function Home() {
             >
               The J-Space
             </a>
-            ;
+            .
           </li>
           <li>
             Running{" "}
@@ -109,151 +120,136 @@ export default function Home() {
           </li>
         </ul>
 
-        <p className="leading-relaxed mb-4">
-          Previously, I researched compute verification at{" "}
-          <a
-            className="hyperlink"
-            href="https://saif.org/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Safe AI Forum
-          </a>
-          . I was also a technical researcher, focusing on{" "}
-          <a
-            className="hyperlink"
-            href="https://turntrout.com/eval-cooperation"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            evaluation gaming mitigations
-          </a>{" "}
-          at{" "}
-          <a
-            className="hyperlink"
-            href="https://www.matsprogram.org/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            MATS
-          </a>
-          ,{" "}
-          <a
-            className="hyperlink"
-            href="https://github.com/jasmineee-li/warp"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            agent security
-          </a>{" "}
-          at{" "}
-          <a
-            className="hyperlink"
-            href="https://www.grayswan.ai/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Gray Swan AI
-          </a>
-          , AI honesty with the{" "}
-          <a
-            className="hyperlink"
-            href="https://www.safe.ai/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Center for AI Safety
-          </a>
-          , and value alignment (
-          <a
-            className="hyperlink"
-            href="https://arxiv.org/abs/2406.20087"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            NeurIPS
-          </a>
-          ,{" "}
-          <a
-            className="hyperlink"
-            href="https://arxiv.org/abs/2509.01938"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            ICLR
-          </a>
-          ).
-        </p>
+        <p className="leading-relaxed mb-2">Previously:</p>
+        <ul className="list-disc pl-6 mb-4 space-y-2 leading-relaxed">
+          <li>
+            Did lots of fun ML safety research:{" "}
+            <a
+              className="hyperlink"
+              href="https://turntrout.com/eval-cooperation"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              evaluation cooperativeness
+            </a>{" "}
+            (
+            <a
+              className="hyperlink"
+              href="https://www.matsprogram.org/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              MATS
+            </a>
+            ),{" "}
+            <a
+              className="hyperlink"
+              href="https://ashtonchew.com/papers/warp.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              agent security
+            </a>{" "}
+            (
+            <a
+              className="hyperlink"
+              href="https://www.grayswan.ai/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Gray Swan AI
+            </a>
+            ), AI honesty (
+            <a
+              className="hyperlink"
+              href="https://www.safe.ai/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Center for AI Safety
+            </a>
+            ), value alignment (
+            <a
+              className="hyperlink"
+              href="https://arxiv.org/abs/2406.20087"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              NeurIPS
+            </a>
+            ,{" "}
+            <a
+              className="hyperlink"
+              href="https://arxiv.org/abs/2509.01938"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              ICLR
+            </a>
+            ).
+          </li>
+          <li>
+            I studied CS and English at Cornell, where I founded{" "}
+            <a
+              className="hyperlink"
+              href="https://cornell-aia.org/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Cornell AI Alignment
+            </a>{" "}
+            and created its{" "}
+            <a
+              className="hyperlink"
+              href="https://cornell-aia.org/programs/cs1998"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              first AI safety course
+            </a>
+            .
+          </li>
+          <li>
+            In my past life I was a chemistry gal &mdash; I loved tinkering with
+            microfluidics and published in{" "}
+            <a
+              className="hyperlink italic"
+              href="https://www.nature.com/articles/s41467-023-39574-3"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Nature Communications
+            </a>{" "}
+            and{" "}
+            <a
+              className="hyperlink italic"
+              href="https://pubs.acs.org/doi/full/10.1021/acs.analchem.0c04883"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Analytical Chemistry
+            </a>
+            .
+          </li>
+        </ul>
 
-        <p className="leading-relaxed mb-4">
-          I studied CS and English at Cornell. While there, I founded{" "}
-          <a
-            className="hyperlink"
-            href="https://cornell-aia.org/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Cornell AI Alignment
-          </a>{" "}
-          and Cornell&apos;s{" "}
-          <a
-            className="hyperlink"
-            href="https://cornell-aia.org/programs/cs1998"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            first AI safety class
-          </a>
-          . In my past life, I enjoyed tinkering with microfluidics, and
-          published in{" "}
-          <a
-            className="hyperlink italic"
-            href="https://www.nature.com/articles/s41467-023-39574-3"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Nature Comm
-          </a>{" "}
-          and{" "}
-          <a
-            className="hyperlink italic"
-            href="https://pubs.acs.org/doi/full/10.1021/acs.analchem.0c04883"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Analytical Chemistry
-          </a>
-          !
-        </p>
-
-        <p className="leading-relaxed mb-4">
-          I grew up in 🇬🇧🇺🇸🇨🇳, and am lucky to have fond memories spanning
-          continents. Some other loves:{" "}
-          <span
-            className={`hoverable-footnote ${
-              activeFootnote === "persimmons" ? "active" : ""
-            }`}
-            onMouseEnter={() => handlePersimmonHover(true)}
-            onMouseLeave={() => handlePersimmonHover(false)}
-          >
-            persimmons
-          </span>
-          , progress and economics,{" "}
-          <a
-            className="hyperlink"
-            href="https://www.givingwhatwecan.org/pledge"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            the 10% pledge 🔸
-          </a>
-          , backpacking, flowers, sketching, tomato egg noodles, San Francisco,
-          my{" "}
-          <Link href="/friends" className="hyperlink">
-            friends
-          </Link>
-          .
-        </p>
+        <p className="leading-relaxed mb-2">Other:</p>
+        <ul className="list-disc pl-6 mb-4 space-y-2 leading-relaxed">
+          <li>
+            Lover of mountain climbing, writing, skydiving,{" "}
+            <span
+              className={`hoverable-footnote ${
+                activeFootnote === "persimmons" ? "active" : ""
+              }`}
+              onMouseEnter={() => handlePersimmonHover(true)}
+              onMouseLeave={() => handlePersimmonHover(false)}
+            >
+              persimmons
+            </span>
+            , and San Francisco.
+          </li>
+          <li>Proud third-culture kid 🇬🇧🇺🇸🇨🇳</li>
+        </ul>
 
         <p className="leading-relaxed mb-4">
           Please reach out and say hi (

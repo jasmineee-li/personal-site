@@ -33,7 +33,7 @@ export default function Vibes() {
   );
 
   return (
-    <div className="py-12 sm:py-16">
+    <div className="pt-6 pb-12 sm:pt-8 sm:pb-16">
       <h1 className="text-xl font-medium mb-2 accent-font">Vibes</h1>
       <p className="vibes-subtitle">
         A scrapbook — things I&apos;m reading, watching, and saving lately.

@@ -269,7 +269,7 @@ function PaperEntry({ paper }: { paper: Paper }) {
 
 export default function Work() {
   return (
-    <div className="py-12 sm:py-16">
+    <div className="pt-6 pb-12 sm:pt-8 sm:pb-16">
       <section className="work-section">
         <h2 className="work-heading accent-font">Papers</h2>
         <ul className="entry-list">
