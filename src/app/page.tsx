@@ -71,7 +71,7 @@ export default function Home() {
           Hi, I&apos;m Jasmine! I work on AI governance.
         </p>
 
-        <p className="mb-2">Currently:</p>
+        <p className="mb-2">Now:</p>
         <ul className="list-disc pl-6 mb-4 space-y-1">
           <li>
             Researching compute verification,{" "}
@@ -248,7 +248,7 @@ export default function Home() {
             </span>
             , and San Francisco.
           </li>
-          <li>Proud third-culture kid 🇬🇧🇺🇸🇨🇳</li>
+          <li>Proud third-culture kid 🌎</li>
         </ul>
 
         <p className="mb-4">
