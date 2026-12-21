@@ -40,7 +40,7 @@ export default function RootLayout({
         <div className="relative">
           <WarmAmbience />
           <SiteHeader />
-          <main className="px-6 max-w-[620px] mx-auto w-full relative z-[1]">
+          <main className="px-6 max-w-[660px] mx-auto w-full relative z-[1]">
             {children}
           </main>
           <Footer />

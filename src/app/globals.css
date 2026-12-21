@@ -83,7 +83,7 @@ body {
 }
 
 .main-content-area {
-  max-width: 620px;
+  max-width: 660px;
   margin: 0 auto;
   position: relative;
 }
@@ -160,7 +160,7 @@ body {
   .sidebar-footnotes {
     display: block;
     position: fixed;
-    right: calc((100vw - 620px) / 2 - 320px);
+    right: calc((100vw - 660px) / 2 - 320px);
     top: 8rem;
     width: 280px;
     max-height: calc(100vh - 10rem);
@@ -170,7 +170,7 @@ body {
 
 @media (min-width: 1600px) {
   .sidebar-footnotes {
-    right: calc((100vw - 620px) / 2 - 350px);
+    right: calc((100vw - 660px) / 2 - 350px);
   }
 }
 
