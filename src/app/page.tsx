@@ -1,6 +1,6 @@
 "use client";
 import "./page.css";
-import { useEffect, useRef, useState } from "react";
+import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import BlogList from "./components/BlogList";
@@ -38,8 +38,6 @@ interface PersimmonPosition {
 }
 
 export default function Home() {
-  const carouselRef = useRef<HTMLDivElement>(null);
-  const [isHovered, setIsHovered] = useState(false);
   const [activeFootnote, setActiveFootnote] = useState<string | null>(null);
   const [showPersimmons, setShowPersimmons] = useState(false);
   const [persimmonPositions, setPersimmonPositions] = useState<
@@ -66,55 +64,6 @@ export default function Home() {
       setActiveFootnote(null);
     }
   };
-
-  useEffect(() => {
-    const carousel = carouselRef.current;
-    if (!carousel) return;
-
-    let scrollPosition = 0;
-    const scrollSpeed = 0.5; // pixels per frame
-    const pauseDuration = 2000; // pause at end in milliseconds
-    let isPaused = false;
-    let animationFrameId: number;
-    let pauseTimeoutId: NodeJS.Timeout;
-    let resumeTimeoutId: NodeJS.Timeout;
-
-    const autoScroll = () => {
-      if (isPaused || isHovered) {
-        animationFrameId = requestAnimationFrame(autoScroll);
-        return;
-      }
-
-      const scrollWidth = carousel.scrollWidth;
-      const clientWidth = carousel.clientWidth;
-
-      scrollPosition += scrollSpeed;
-
-      // Reset to start when reaching the end
-      if (scrollPosition >= scrollWidth - clientWidth) {
-        isPaused = true;
-        pauseTimeoutId = setTimeout(() => {
-          scrollPosition = 0;
-          carousel.scrollLeft = 0; // Instant reset instead of smooth
-          resumeTimeoutId = setTimeout(() => {
-            isPaused = false;
-          }, 500);
-        }, pauseDuration);
-      } else {
-        carousel.scrollLeft = scrollPosition; // Direct property assignment is faster
-      }
-
-      animationFrameId = requestAnimationFrame(autoScroll);
-    };
-
-    animationFrameId = requestAnimationFrame(autoScroll);
-
-    return () => {
-      cancelAnimationFrame(animationFrameId);
-      clearTimeout(pauseTimeoutId);
-      clearTimeout(resumeTimeoutId);
-    };
-  }, [isHovered]);
 
   return (
     <div className="py-12 sm:py-16 content-with-sidebar">
@@ -314,85 +263,6 @@ export default function Home() {
           </span>
           )!
         </p>
-
-        {/* Photo Carousel */}
-        <div className="mt-10 sm:mt-12">
-          <div
-            className="carousel-container"
-            ref={carouselRef}
-            onMouseEnter={() => setIsHovered(true)}
-            onMouseLeave={() => setIsHovered(false)}
-          >
-            <div className="carousel-track">
-              <div className="carousel-item">
-                <Image
-                  src="/assets/IMG_6149.JPG"
-                  alt="Personal photo"
-                  className="carousel-image"
-                  width={400}
-                  height={300}
-                  quality={85}
-                  loading="lazy"
-                />
-              </div>
-              <div className="carousel-item">
-                <Image
-                  src="/assets/IMG_5634.jpg"
-                  alt="Personal photo"
-                  className="carousel-image"
-                  width={400}
-                  height={300}
-                  quality={85}
-                  loading="lazy"
-                />
-              </div>
-              <div className="carousel-item">
-                <Image
-                  src="/assets/IMG_4330.jpg"
-                  alt="Personal photo"
-                  className="carousel-image"
-                  width={400}
-                  height={300}
-                  quality={85}
-                  loading="lazy"
-                />
-              </div>
-              <div className="carousel-item">
-                <Image
-                  src="/assets/IMG_2781.jpg"
-                  alt="Personal photo"
-                  className="carousel-image"
-                  width={400}
-                  height={300}
-                  quality={85}
-                  loading="lazy"
-                />
-              </div>
-              <div className="carousel-item">
-                <Image
-                  src="/assets/IMG_1174.JPEG"
-                  alt="Personal photo"
-                  className="carousel-image"
-                  width={400}
-                  height={300}
-                  quality={85}
-                  loading="lazy"
-                />
-              </div>
-              <div className="carousel-item">
-                <Image
-                  src="/assets/IMG_0210.JPG"
-                  alt="Personal photo"
-                  className="carousel-image"
-                  width={400}
-                  height={300}
-                  quality={85}
-                  loading="lazy"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
 
         {/* Recent writing */}
         <div className="mt-12 sm:mt-16 border-t border-gray-200 pt-8">

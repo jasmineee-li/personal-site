@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
-import Navbar from "./components/Navbar";
+import SiteHeader from "./components/SiteHeader";
 import Footer from "./components/Footer";
 import WarmAmbience from "./components/WarmAmbience";
 
@@ -46,7 +46,7 @@ export default function RootLayout({
       <body className={`${geistSans.variable} ${spaceGrotesk.variable} antialiased`}>
         <div className="flex flex-col min-h-screen relative">
           <WarmAmbience />
-          <Navbar />
+          <SiteHeader />
           <main className="flex-grow px-6 max-w-[720px] mx-auto w-full relative z-[1]">
             {children}
           </main>
