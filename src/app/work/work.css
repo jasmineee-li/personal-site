@@ -41,10 +41,14 @@
 }
 
 .entry-meta {
-  margin-top: 0.15rem;
+  margin-top: 0.1rem;
   font-size: 0.9rem;
   line-height: 1.55;
   color: var(--text-secondary);
+}
+
+.entry-authors {
+  margin-top: 0;
 }
 
 .entry-meta .me {
@@ -54,6 +58,10 @@
 
 .entry-venue {
   font-style: italic;
+}
+
+.entry-links {
+  font-size: 0.85rem;
 }
 
 .entry-links {

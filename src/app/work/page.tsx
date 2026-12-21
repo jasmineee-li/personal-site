@@ -12,21 +12,19 @@ type Paper = {
   links?: PaperLink[];
 };
 
-const isMe = (author: string) => author.startsWith("Li, J");
+const isMe = (author: string) => author.startsWith("Jasmine Li");
 
 const papers: Paper[] = [
   {
     title: "AI Epistemic Risks: Emerging Mechanisms & Evidence",
     href: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6873005",
     authors: [
-      "Casper, S.",
-      "Stray, J.",
-      "Gausen, A.",
-      "Jones, C.",
-      "Christian, B.",
-      "Li, J.X.",
-      "Bengio, Y.",
-      "Rand, D.",
+      "Mick Yang",
+      "Stephen Casper",
+      "Jonathan Stray",
+      "Jasmine Li",
+      "Cameron Jones",
+      "Anna Gausen",
       "et al.",
     ],
     venue: "SSRN, 2026",
@@ -42,13 +40,13 @@ const papers: Paper[] = [
       "Automated Auditing: Expanding Independent Oversight of Frontier AI Companies",
     href: "https://automatedauditing.ai/",
     authors: [
-      "Yang, J.C.*",
-      "Ge-Wang, C.*",
+      "Joshua C. Yang*",
+      "Catherine Ge-Wang*",
       "…",
-      "Li, J.X.",
+      "Jasmine Li",
       "…",
-      "Wu, J.",
-      "Bakker, M.A.",
+      "Jeff Wu",
+      "Michiel A. Bakker",
     ],
     venue: "White paper, 2026",
     links: [
@@ -60,12 +58,12 @@ const papers: Paper[] = [
     title: "GLM-5.2 Risk Evaluation Report",
     href: "https://www.safer-ai.org/research/glm-5-2-evaluation-report",
     authors: [
-      "Dixit, C.",
-      "Davies, J.",
-      "Li, J.X.",
-      "Bruckamp, B.",
-      "Kengott, J.",
-      "Papadatos, H.",
+      "Chinmayi Dixit*",
+      "Jacob Davies*",
+      "Jasmine Li",
+      "Benedict Bruckamp",
+      "Jack Kengott",
+      "Henry Papadatos",
     ],
     venue: "SaferAI, 2026",
     links: [
@@ -80,12 +78,12 @@ const papers: Paper[] = [
       "WARP: Measuring and Mitigating Evaluation Awareness in Browser-Agent Safety Benchmarks",
     href: "https://ashtonchew.com/papers/warp.pdf",
     authors: [
-      "Li, J.X.*",
-      "Chew, A.*",
-      "Lin, M.",
-      "Jones, E.K.",
-      "Fu, X.",
-      "Zou, A.",
+      "Jasmine Li*",
+      "Ashton Chew*",
+      "Maxwell Lin",
+      "Eliot Krzysztof Jones",
+      "Xiaohan Fu",
+      "Andy Zou",
     ],
     venue: "ICML 2026 AI4Good Workshop (Spotlight)",
     links: [
@@ -96,7 +94,7 @@ const papers: Paper[] = [
   {
     title: "Eval Cooperativeness Mitigates Evaluation Gaming in LLMs",
     href: "/eval-coop-paper.pdf",
-    authors: ["Li, J.X.", "Turner, A.M."],
+    authors: ["Jasmine Li", "Alex Turner"],
     venue: "FAR.AI Seoul Alignment Workshop, 2026",
     links: [
       { label: "pdf", href: "/eval-coop-paper.pdf" },
@@ -110,14 +108,27 @@ const papers: Paper[] = [
   {
     title: "EigenBench: A Comparative Behavioral Measure of Value Alignment",
     href: "https://arxiv.org/abs/2509.01938",
-    authors: ["Chang, J.", "Piff, L.", "Sana, S.", "Li, J.X.", "Levine, L."],
+    authors: [
+      "Jonathn Chang",
+      "Leonhard Piff",
+      "Suvadip Sana",
+      "Jasmine Li",
+      "Lionel Levine",
+    ],
     venue: "ICLR 2026 (Oral, top 5%)",
     links: [{ label: "arXiv", href: "https://arxiv.org/abs/2509.01938" }],
   },
   {
     title: "ProgressGym: Alignment with a Millennium of Moral Progress",
     href: "https://arxiv.org/abs/2406.20087",
-    authors: ["Qiu, T.", "Zhang, Y.", "Huang, Z.", "Li, J.X.", "et al."],
+    authors: [
+      "Tianyi Qiu",
+      "Yang Zhang",
+      "Xuchuan Huang",
+      "Jasmine Li",
+      "Jiaming Ji",
+      "Yaodong Yang",
+    ],
     venue: "NeurIPS 2024 (Spotlight, top 10%)",
     links: [{ label: "arXiv", href: "https://arxiv.org/abs/2406.20087" }],
   },
@@ -125,7 +136,7 @@ const papers: Paper[] = [
     title:
       "Measuring AI-Induced Disempowerment: A Framework and Proposed Metrics",
     href: "",
-    authors: ["Chooi, J.Q.*", "Li, J.X.*", "Lee, J.*"],
+    authors: ["J.Q. Chooi*", "Jasmine Li*", "J. Lee*"],
     venue: "ACL 2026 EvalEval Workshop",
   },
   {
@@ -133,12 +144,12 @@ const papers: Paper[] = [
       "Scaling laws for contrastive activation addition with refusal mechanisms and Llama 2 models",
     href: "https://arxiv.org/abs/2507.11771",
     authors: [
-      "Ali, S.A.R.",
-      "Xu, J.",
-      "Yang, I.",
-      "Li, J.X.",
-      "Arslan, A.",
-      "Benham, C.",
+      "Sheikh Abdur Raheem Ali",
+      "Justin Xu",
+      "Ivory Yang",
+      "Jasmine Li",
+      "Ayse Arslan",
+      "Clark Benham",
     ],
     venue: "ICML 2025 NewInML Workshop",
     links: [{ label: "arXiv", href: "https://arxiv.org/abs/2507.11771" }],
@@ -147,7 +158,7 @@ const papers: Paper[] = [
     title:
       "Machining water through laser cutting of nanoparticle-encased water pancakes",
     href: "https://www.nature.com/articles/s41467-023-39574-3",
-    authors: ["Niu, J.", "Liu, W.", "Li, J.X.", "et al."],
+    authors: ["Jicheng Niu", "Wenjing Liu", "Jasmine Li", "et al."],
     venue: "Nature Communications, 2023",
     links: [
       { label: "paper", href: "https://www.nature.com/articles/s41467-023-39574-3" },
@@ -157,7 +168,15 @@ const papers: Paper[] = [
     title:
       "A three-dimensional paper-based isoelectric focusing device for direct analysis of proteins in physiological samples",
     href: "https://pubs.acs.org/doi/full/10.1021/acs.analchem.0c04883",
-    authors: ["Jiang, X.", "Li, F.", "Niu, J.", "Bao, Z.", "Wei, Z.", "Li, J.X."],
+    authors: [
+      "Jicheng Niu",
+      "Zhihui Bao",
+      "Zining Wei",
+      "Jasmine Li",
+      "Bin Gao",
+      "Xiaofan Jiang",
+      "Fei Li",
+    ],
     venue: "Analytical Chemistry, 2021",
     links: [
       {
@@ -170,10 +189,18 @@ const papers: Paper[] = [
 
 const inPreparation: Paper[] = [
   {
-    title: "Open Problems in Technical AI Governance, 2nd edition",
+    title: "Open Problems in Technical AI Governance",
     href: "",
-    authors: ["Reuel, A.", "…", "Li, J.X.", "et al."],
-    venue: "",
+    authors: [
+      "Anka Reuel*",
+      "Jasmine Li*",
+      "Laprevotte*",
+      "Tran*",
+      "Farhat*",
+      "Wei*",
+      "et al.",
+    ],
+    venue: "2027, forthcoming",
     note: "Co-lead; lead author of the Verification section.",
   },
 ];
@@ -193,9 +220,6 @@ function Authors({ authors }: { authors: string[] }) {
 
 function PaperEntry({ paper }: { paper: Paper }) {
   const external = paper.href.startsWith("http");
-  const hasStar = paper.authors.some((a) => a.endsWith("*"));
-  const lastAuthor = paper.authors[paper.authors.length - 1];
-  const authorsEnd = lastAuthor.endsWith(".") ? "" : ".";
   return (
     <li className="entry">
       {paper.href ? (
@@ -212,16 +236,8 @@ function PaperEntry({ paper }: { paper: Paper }) {
         <span>{paper.title}</span>
       )}
       <p className="entry-meta">
-        <Authors authors={paper.authors} />
-        {authorsEnd}
-        {paper.venue ? (
-          <>
-            {" "}
-            <span className="entry-venue">{paper.venue}</span>.
-          </>
-        ) : null}
-        {paper.note ? <> {paper.note}</> : null}
-        {hasStar ? <> *Equal contribution.</> : null}
+        {paper.venue ? <span className="entry-venue">{paper.venue}</span> : null}
+        {paper.note ? <> · {paper.note}</> : null}
         {paper.links && paper.links.length > 0 ? (
           <>
             {" "}
@@ -243,6 +259,9 @@ function PaperEntry({ paper }: { paper: Paper }) {
             </span>
           </>
         ) : null}
+      </p>
+      <p className="entry-meta entry-authors">
+        <Authors authors={paper.authors} />
       </p>
     </li>
   );
