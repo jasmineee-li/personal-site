@@ -298,6 +298,7 @@ export default function Work() {
         <BlogList />
       </section>
 
+      {/* Media and Mentorship, hidden for now.
       <section className="work-section">
         <h2 className="work-heading accent-font">Media</h2>
         <ul className="entry-list">
@@ -342,6 +343,7 @@ export default function Work() {
           </li>
         </ul>
       </section>
+      */}
     </div>
   );
 }
