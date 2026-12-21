@@ -6,7 +6,6 @@ import "./SiteHeader.css";
 
 const navLinks = [
   { href: "/work", label: "work" },
-  { href: "/now", label: "now" },
   { href: "/resume", label: "resume" },
 ];
 
