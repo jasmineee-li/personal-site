@@ -189,7 +189,7 @@ export default function Home() {
             ).
           </li>
           <li>
-            I studied CS and English at Cornell, where I founded{" "}
+            Studied CS and English at Cornell, where I founded{" "}
             <a
               className="hyperlink"
               href="https://cornell-aia.org/"
@@ -210,7 +210,7 @@ export default function Home() {
             .
           </li>
           <li>
-            In my past life I was a chemistry gal &mdash; I loved tinkering with
+            In my past life I was a chemistry gal -- I loved tinkering with
             microfluidics and published in{" "}
             <a
               className="hyperlink italic"
