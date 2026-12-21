@@ -8,11 +8,11 @@ type Paper = {
   href: string;
   authors: string[];
   venue: string;
+  year: number;
+  tags?: string[];
   note?: string;
   links?: PaperLink[];
 };
-
-const isMe = (author: string) => author.startsWith("Jasmine Li");
 
 const papers: Paper[] = [
   {
@@ -27,10 +27,11 @@ const papers: Paper[] = [
       "Anna Gausen",
       "et al.",
     ],
-    venue: "SSRN, 2026",
+    venue: "SSRN",
+    year: 2026,
     links: [
       {
-        label: "SSRN",
+        label: "paper",
         href: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6873005",
       },
     ],
@@ -39,16 +40,9 @@ const papers: Paper[] = [
     title:
       "Automated Auditing: Expanding Independent Oversight of Frontier AI Companies",
     href: "https://automatedauditing.ai/",
-    authors: [
-      "Joshua C. Yang*",
-      "Catherine Ge-Wang*",
-      "…",
-      "Jasmine Li",
-      "…",
-      "Jeff Wu",
-      "Michiel A. Bakker",
-    ],
-    venue: "White paper, 2026",
+    authors: ["Joshua C. Yang", "Catherine Ge-Wang", "and 45 others"],
+    venue: "White paper",
+    year: 2026,
     links: [
       { label: "website", href: "https://automatedauditing.ai/" },
       { label: "arXiv", href: "https://arxiv.org/abs/2612.23541" },
@@ -65,7 +59,8 @@ const papers: Paper[] = [
       "Jack Kengott",
       "Henry Papadatos",
     ],
-    venue: "SaferAI, 2026",
+    venue: "SaferAI",
+    year: 2026,
     links: [
       {
         label: "report",
@@ -85,24 +80,24 @@ const papers: Paper[] = [
       "Xiaohan Fu",
       "Andy Zou",
     ],
-    venue: "ICML 2026 AI4Good Workshop (Spotlight)",
+    venue: "ICML AI4Good Workshop",
+    year: 2026,
+    tags: ["Spotlight"],
     links: [
       { label: "pdf", href: "https://ashtonchew.com/papers/warp.pdf" },
-      { label: "GitHub", href: "https://github.com/jasmineee-li/warp" },
+      { label: "code", href: "https://github.com/jasmineee-li/warp" },
     ],
   },
   {
     title: "Eval Cooperativeness Mitigates Evaluation Gaming in LLMs",
     href: "/eval-coop-paper.pdf",
     authors: ["Jasmine Li", "Alex Turner"],
-    venue: "FAR.AI Seoul Alignment Workshop, 2026",
+    venue: "FAR.AI Seoul Alignment Workshop",
+    year: 2026,
     links: [
       { label: "pdf", href: "/eval-coop-paper.pdf" },
       { label: "blog", href: "https://turntrout.com/eval-cooperation" },
-      {
-        label: "GitHub",
-        href: "https://github.com/jasmineee-li/eval-awareness/",
-      },
+      { label: "code", href: "https://github.com/jasmineee-li/eval-awareness/" },
     ],
   },
   {
@@ -115,7 +110,9 @@ const papers: Paper[] = [
       "Jasmine Li",
       "Lionel Levine",
     ],
-    venue: "ICLR 2026 (Oral, top 5%)",
+    venue: "ICLR",
+    year: 2026,
+    tags: ["Oral"],
     links: [{ label: "arXiv", href: "https://arxiv.org/abs/2509.01938" }],
   },
   {
@@ -129,7 +126,9 @@ const papers: Paper[] = [
       "Jiaming Ji",
       "Yaodong Yang",
     ],
-    venue: "NeurIPS 2024 (Spotlight, top 10%)",
+    venue: "NeurIPS",
+    year: 2024,
+    tags: ["Spotlight"],
     links: [{ label: "arXiv", href: "https://arxiv.org/abs/2406.20087" }],
   },
   {
@@ -137,7 +136,8 @@ const papers: Paper[] = [
       "Measuring AI-Induced Disempowerment: A Framework and Proposed Metrics",
     href: "",
     authors: ["J.Q. Chooi*", "Jasmine Li*", "J. Lee*"],
-    venue: "ACL 2026 EvalEval Workshop",
+    venue: "ACL EvalEval Workshop",
+    year: 2026,
   },
   {
     title:
@@ -151,7 +151,8 @@ const papers: Paper[] = [
       "Ayse Arslan",
       "Clark Benham",
     ],
-    venue: "ICML 2025 NewInML Workshop",
+    venue: "ICML NewInML Workshop",
+    year: 2025,
     links: [{ label: "arXiv", href: "https://arxiv.org/abs/2507.11771" }],
   },
   {
@@ -159,7 +160,8 @@ const papers: Paper[] = [
       "Machining water through laser cutting of nanoparticle-encased water pancakes",
     href: "https://www.nature.com/articles/s41467-023-39574-3",
     authors: ["Jicheng Niu", "Wenjing Liu", "Jasmine Li", "et al."],
-    venue: "Nature Communications, 2023",
+    venue: "Nature Communications",
+    year: 2023,
     links: [
       { label: "paper", href: "https://www.nature.com/articles/s41467-023-39574-3" },
     ],
@@ -177,7 +179,8 @@ const papers: Paper[] = [
       "Xiaofan Jiang",
       "Fei Li",
     ],
-    venue: "Analytical Chemistry, 2021",
+    venue: "Analytical Chemistry",
+    year: 2021,
     links: [
       {
         label: "paper",
@@ -200,69 +203,46 @@ const inPreparation: Paper[] = [
       "Wei*",
       "et al.",
     ],
-    venue: "2027, forthcoming",
+    venue: "Forthcoming",
+    year: 2027,
     note: "Co-lead; lead author of the Verification section.",
   },
 ];
 
-function Authors({ authors }: { authors: string[] }) {
-  return (
-    <>
-      {authors.map((a, i) => (
-        <span key={i}>
-          {isMe(a) ? <span className="me">{a}</span> : a}
-          {i < authors.length - 1 ? ", " : ""}
-        </span>
-      ))}
-    </>
-  );
-}
+const ext = (href: string) =>
+  href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {};
 
 function PaperEntry({ paper }: { paper: Paper }) {
-  const external = paper.href.startsWith("http");
+  const metaParts: React.ReactNode[] = [
+    <span key="venue" className="entry-venue">
+      {paper.venue} {paper.year}
+    </span>,
+    ...(paper.tags ?? []).map((t) => <span key={t}>{t}</span>),
+    ...(paper.links ?? []).map((l) => (
+      <a key={l.href} href={l.href} {...ext(l.href)}>
+        {l.label}
+      </a>
+    )),
+  ];
   return (
     <li className="entry">
       {paper.href ? (
-        <a
-          href={paper.href}
-          className="entry-title"
-          {...(external
-            ? { target: "_blank", rel: "noopener noreferrer" }
-            : {})}
-        >
+        <a href={paper.href} className="entry-title" {...ext(paper.href)}>
           {paper.title}
         </a>
       ) : (
-        <span>{paper.title}</span>
+        <span className="entry-title">{paper.title}</span>
       )}
-      <p className="entry-meta">
-        {paper.venue ? <span className="entry-venue">{paper.venue}</span> : null}
-        {paper.note ? <> · {paper.note}</> : null}
-        {paper.links && paper.links.length > 0 ? (
-          <>
-            {" "}
-            <span className="entry-links">
-              {paper.links.map((l, i) => (
-                <span key={l.label}>
-                  {i > 0 ? " " : ""}[
-                  <a
-                    href={l.href}
-                    {...(l.href.startsWith("http")
-                      ? { target: "_blank", rel: "noopener noreferrer" }
-                      : {})}
-                  >
-                    {l.label}
-                  </a>
-                  ]
-                </span>
-              ))}
-            </span>
-          </>
-        ) : null}
+      <p className="entry-meta">{paper.authors.join(", ")}</p>
+      <p className="entry-meta entry-line">
+        {metaParts.map((part, i) => (
+          <span key={i}>
+            {i > 0 ? <span className="entry-sep">·</span> : null}
+            {part}
+          </span>
+        ))}
       </p>
-      <p className="entry-meta entry-authors">
-        <Authors authors={paper.authors} />
-      </p>
+      {paper.note ? <p className="entry-meta">{paper.note}</p> : null}
     </li>
   );
 }
@@ -314,9 +294,7 @@ export default function Work() {
             >
               AI Evaluators Struggle as Models Know They&apos;re Being Tested
             </a>
-            <p className="entry-meta">
-              <span className="entry-venue">The Information, AI Agenda</span>
-            </p>
+            <p className="entry-meta">The Information, AI Agenda</p>
           </li>
         </ul>
       </section>
