@@ -3,53 +3,7 @@ import BlogList from "../components/BlogList";
 export default function Projects() {
   return (
     <div className="py-12 sm:py-16">
-      <div className="mb-10 space-y-4 leading-relaxed">
-        <p>
-          I currently focus on technical and international governance of
-          frontier AI. In the past, I&apos;ve explored a{" "}
-          <span className="research-reveal">
-            <span className="hoverable-footnote" tabIndex={0}>
-              variety of other research questions
-            </span>
-            <span className="research-popover" role="note">
-              <span className="research-item">
-                <span className="font-semibold">Oversight and control.</span>{" "}
-                What oversight measures robustly scale to increasingly capable
-                frontier language models? How do we understand situational
-                awareness, model introspection, and other mentalistic
-                properties?
-              </span>
-              <span className="research-item">
-                <span className="font-semibold">
-                  Value alignment and epistemics.
-                </span>{" "}
-                How can we train models to be more honest? How can AI uplift
-                human truth-seeking and moral progress, and how do we prevent
-                harmful value lock-in?
-              </span>
-              <span className="research-item">
-                <span className="font-semibold">Agent security.</span> How do we
-                design scalable, realistic environments for evaluating agent
-                misuse and misbehavior — for example, in computer use and MCP
-                settings?
-              </span>
-              <span className="research-item">
-                How do we operationalize AI-induced human disempowerment?
-              </span>
-            </span>
-          </span>{" "}
-          in technical AI safety and alignment.
-        </p>
-
-        <p>
-          As a doer and generalist, I try to make things happen in the world
-          strategically. As a researcher, I enjoy rapid experimentation and
-          careful truth-seeking. I absolutely love my work — I&apos;m very
-          lucky ☺︎
-        </p>
-      </div>
-
-      <h2 className="text-xl font-bold mb-4 border-t border-gray-200 pt-8 accent-font">
+      <h2 className="text-xl font-bold mb-4 accent-font">
         Papers
       </h2>
       <ul className="list-disc pl-6 space-y-3">
