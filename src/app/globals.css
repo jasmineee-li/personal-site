@@ -91,18 +91,38 @@ body {
 /* Hoverable footnote text */
 .hoverable-footnote {
   cursor: pointer;
-  transition: all 0.2s ease;
-  border-bottom: 1px dotted rgba(247, 96, 69, 0.3);
+  color: var(--accent);
+  font-weight: 600;
+  text-shadow: 0 0 10px rgba(247, 96, 69, 0.35);
+  animation: persimmonGlow 2.6s ease-in-out infinite;
+  transition: color 0.2s ease, background-color 0.2s ease, text-shadow 0.2s ease;
 }
 
 .hoverable-footnote:hover,
 .hoverable-footnote.active {
-  color: var(--accent);
-  background-color: rgba(247, 96, 69, 0.08);
+  color: var(--link-hover);
+  background-color: rgba(247, 96, 69, 0.1);
+  text-shadow: 0 0 14px rgba(247, 96, 69, 0.6);
   padding: 2px 4px;
   margin: -2px -4px;
   border-radius: 3px;
-  border-bottom: none;
+  animation: none;
+}
+
+@keyframes persimmonGlow {
+  0%,
+  100% {
+    text-shadow: 0 0 6px rgba(247, 96, 69, 0.25);
+  }
+  50% {
+    text-shadow: 0 0 16px rgba(247, 96, 69, 0.6);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hoverable-footnote {
+    animation: none;
+  }
 }
 
 /* Inline hover reveal (e.g. past research questions) */
