@@ -37,10 +37,10 @@ export default function RootLayout({
         />
       </head>
       <body className={`${geistSans.variable} antialiased`}>
-        <div className="flex flex-col min-h-screen relative">
+        <div className="relative">
           <WarmAmbience />
           <SiteHeader />
-          <main className="flex-grow px-6 max-w-[720px] mx-auto w-full relative z-[1]">
+          <main className="px-6 max-w-[620px] mx-auto w-full relative z-[1]">
             {children}
           </main>
           <Footer />

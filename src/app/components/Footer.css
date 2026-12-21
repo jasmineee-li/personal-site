@@ -1,11 +1,24 @@
-/* src/app/page.css */
-.hyperlink {
-  text-decoration: underline;
-  text-decoration-color: lightgray; /* Lighter gray underline */
-  color: inherit; /* Inherit text color */
+/* One muted line of links, flowing after the content. */
+.site-footer {
+  max-width: 620px;
+  margin: 2.5rem auto 0;
+  padding: 0 1.5rem 5rem;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  position: relative;
+  z-index: 1;
 }
 
-.hyperlink:hover {
-  text-decoration-color: #6ab04c; /* Change underline to a muted green on hover */
-  color: #6ab04c; /* Change text color to a muted green on hover */
+.site-footer a {
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.site-footer a:hover {
+  color: var(--accent);
+}
+
+.site-footer-sep {
+  margin: 0 0.6rem;
 }

@@ -287,7 +287,7 @@ export default function Work() {
 
       <section className="work-section" id="blog">
         <h2 className="work-heading accent-font scroll-mt-8">Blog</h2>
-        <p className="mb-5 leading-relaxed">
+        <p className="mb-5">
           I write about AI at{" "}
           <a
             className="hyperlink italic"

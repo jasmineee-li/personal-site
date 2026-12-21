@@ -67,12 +67,12 @@ export default function Home() {
     <div className="pt-6 pb-12 sm:pt-8 sm:pb-16 content-with-sidebar">
       {/* Main Content */}
       <div className="main-content-area">
-        <p className="leading-relaxed mb-4">
+        <p className="mb-4">
           Hi, I&apos;m Jasmine! I work on AI governance.
         </p>
 
-        <p className="leading-relaxed mb-2">Currently:</p>
-        <ul className="list-disc pl-6 mb-4 space-y-2 leading-relaxed">
+        <p className="mb-2">Currently:</p>
+        <ul className="list-disc pl-6 mb-4 space-y-1">
           <li>
             Researching compute verification,{" "}
             <a
@@ -120,8 +120,8 @@ export default function Home() {
           </li>
         </ul>
 
-        <p className="leading-relaxed mb-2">Previously:</p>
-        <ul className="list-disc pl-6 mb-4 space-y-2 leading-relaxed">
+        <p className="mb-2">Previously:</p>
+        <ul className="list-disc pl-6 mb-4 space-y-1">
           <li>
             Did lots of fun ML safety research:{" "}
             <a
@@ -233,8 +233,8 @@ export default function Home() {
           </li>
         </ul>
 
-        <p className="leading-relaxed mb-2">Other:</p>
-        <ul className="list-disc pl-6 mb-4 space-y-2 leading-relaxed">
+        <p className="mb-2">Other:</p>
+        <ul className="list-disc pl-6 mb-4 space-y-1">
           <li>
             Lover of mountain climbing, writing, skydiving,{" "}
             <span
@@ -251,7 +251,7 @@ export default function Home() {
           <li>Proud third-culture kid 🇬🇧🇺🇸🇨🇳</li>
         </ul>
 
-        <p className="leading-relaxed mb-4">
+        <p className="mb-4">
           Please reach out and say hi (
           <span className="whitespace-nowrap italic">
             jasmine xinze li [at] gmail [dot] com

@@ -1,36 +1,27 @@
 import "./Footer.css";
 
+const links = [
+  { label: "substack", href: "https://jasminexli.substack.com" },
+  { label: "linkedin", href: "https://www.linkedin.com/in/jasminexli/" },
+  { label: "twitter", href: "https://x.com/jasminexli" },
+  { label: "github", href: "https://github.com/jasmineee-li" },
+  {
+    label: "google scholar",
+    href: "https://scholar.google.com/citations?user=LSidePQAAAAJ&hl=en",
+  },
+];
+
 const Footer = () => {
   return (
-    <footer className="border-t border-gray-200 mt-16 py-8" style={{ background: 'var(--background)' }}>
-      <div className="max-w-[720px] mx-auto px-6">
-        <div className="text-sm text-gray-600 mb-3">
-          jasmine xinze li [at] gmail [dot] com
-        </div>
-        <div className="flex flex-wrap gap-4 text-sm">
-          <a href="https://jasminexli.substack.com" className="hyperlink">
-            substack
+    <footer className="site-footer">
+      {links.map((l, i) => (
+        <span key={l.href}>
+          {i > 0 ? <span className="site-footer-sep">·</span> : null}
+          <a href={l.href} target="_blank" rel="noopener noreferrer">
+            {l.label}
           </a>
-          <a
-            href="https://www.linkedin.com/in/jasminexli/"
-            className="hyperlink"
-          >
-            linkedin
-          </a>
-          <a href="https://x.com/jasminexli" className="hyperlink">
-            twitter
-          </a>
-          <a href="https://github.com/jasmineee-li" className="hyperlink">
-            github
-          </a>
-          <a
-            href="https://scholar.google.com/citations?user=LSidePQAAAAJ&hl=en&authuser=1x"
-            className="hyperlink"
-          >
-            google scholar
-          </a>
-        </div>
-      </div>
+        </span>
+      ))}
     </footer>
   );
 };

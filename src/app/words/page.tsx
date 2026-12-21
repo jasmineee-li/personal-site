@@ -43,14 +43,14 @@ export default function Words() {
   return (
     <div className="pt-6 pb-12 sm:pt-8 sm:pb-16">
       <h1 className="text-xl font-medium mb-6 accent-font">Words</h1>
-      <p className="mb-10 leading-relaxed">
+      <p className="mb-10">
         Passages I&apos;ve come across and want to keep.
       </p>
       <div className="space-y-10">
         {quotes.map((quote, i) => (
           <figure key={i} className="border-l-2 border-gray-300 pl-5">
             {quote.paragraphs.map((paragraph, j) => (
-              <p key={j} className="mb-3 leading-relaxed">
+              <p key={j} className="mb-3">
                 {paragraph}
               </p>
             ))}
