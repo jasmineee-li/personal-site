@@ -163,8 +163,6 @@ body {
     right: calc((100vw - 660px) / 2 - 320px);
     top: 8rem;
     width: 280px;
-    max-height: calc(100vh - 10rem);
-    overflow-y: auto;
   }
 }
 
@@ -175,6 +173,11 @@ body {
 }
 
 .footnote-item {
+  /* All footnotes share one spot; only the active one is visible. */
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
   font-size: 0.875rem;
   opacity: 0;
   transition: opacity 0.3s ease;
