@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
+import { Cardo } from "next/font/google";
 import "./globals.css";
 import SiteHeader from "./components/SiteHeader";
 import Footer from "./components/Footer";
@@ -11,6 +12,13 @@ const geistSans = localFont({
   weight: "100 900",
 });
 
+const cardo = Cardo({
+  weight: ["400", "700"],
+  style: ["normal", "italic"],
+  subsets: ["latin", "latin-ext"],
+  variable: "--font-cardo",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   title: "Jasmine Li",
@@ -28,7 +36,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" suppressHydrationWarning className={cardo.variable}>
       <head>
         <script
           dangerouslySetInnerHTML={{
