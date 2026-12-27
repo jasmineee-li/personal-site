@@ -14,3 +14,21 @@
     font-size: 1.25rem !important; /* 20px */
   }
 }
+
+/* Sign-off photo at the end of the page. */
+.signoff-photo {
+  margin: 2.5rem 0 0;
+}
+
+.signoff-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.signoff-photo figcaption {
+  margin-top: 0.6rem;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}

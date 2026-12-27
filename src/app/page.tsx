@@ -258,6 +258,17 @@ export default function Home() {
           </span>
           )!
         </p>
+
+        <figure className="signoff-photo">
+          <Image
+            src="/photos/jasmine.jpg"
+            alt="Jasmine laughing, in a redwood forest"
+            width={1224}
+            height={1206}
+            sizes="(max-width: 660px) 100vw, 612px"
+          />
+          <figcaption>Somewhere in the redwoods.</figcaption>
+        </figure>
       </div>
 
       {/* Sidebar with Footnotes */}
