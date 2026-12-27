@@ -67,6 +67,14 @@ export default function Home() {
     <div className="pt-6 pb-12 sm:pt-8 sm:pb-16 content-with-sidebar">
       {/* Main Content */}
       <div className="main-content-area">
+        <Image
+          src="/photos/jasmine-square.jpg"
+          alt="Jasmine laughing, in a redwood forest"
+          width={180}
+          height={180}
+          priority
+          className="intro-photo"
+        />
         <p className="mb-4">
           Hi, I&apos;m Jasmine! I work on AI governance.
         </p>
