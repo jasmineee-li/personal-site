@@ -20,9 +20,19 @@ const cardo = Cardo({
   display: "swap",
 });
 
+const description =
+  "AI policy researcher working on compute verification, China's AI landscape, and AI auditing.";
+
 export const metadata: Metadata = {
   title: "Jasmine Li",
-  description: "Jasmine's personal site",
+  description,
+  openGraph: {
+    title: "Jasmine Li",
+    description,
+    url: "https://jasminexli.com",
+    siteName: "Jasmine Li",
+    type: "website",
+  },
 };
 
 export const viewport: Viewport = {
