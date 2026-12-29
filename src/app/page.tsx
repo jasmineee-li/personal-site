@@ -76,13 +76,30 @@ export default function Home() {
           className="intro-photo"
         />
         <p className="mb-4">
-          Hi, I&apos;m Jasmine! I work on AI governance.
+          Hi, I&apos;m Jasmine! I work on AI policy.
         </p>
 
         <p className="mb-2">Now:</p>
         <ul className="list-disc pl-6 mb-4 space-y-1">
           <li>
-            Researching compute verification,{" "}
+            Researching{" "}
+            <a
+              className="hyperlink"
+              href="https://firstscattering.com/p/the-compute-verification-post"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              compute
+            </a>{" "}
+            <a
+              className="hyperlink"
+              href="https://jasminexli.substack.com/p/verifying-a-datacenter-is-not-that"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              verification
+            </a>
+            ,{" "}
             <a
               className="hyperlink"
               href="https://automatedauditing.ai/"
