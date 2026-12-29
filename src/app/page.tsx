@@ -223,14 +223,14 @@ export default function Home() {
             >
               Cornell AI Alignment
             </a>{" "}
-            and created its{" "}
+            and Cornell&apos;s{" "}
             <a
               className="hyperlink"
               href="https://cornell-aia.org/programs/cs1998"
               target="_blank"
               rel="noopener noreferrer"
             >
-              first AI safety course
+              first ML safety course
             </a>
             .
           </li>
