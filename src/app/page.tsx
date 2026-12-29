@@ -102,20 +102,20 @@ export default function Home() {
             ,{" "}
             <a
               className="hyperlink"
+              href="https://jasminexli.substack.com/p/ai-safety-in-china-a-primer"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              China&apos;s AI landscape
+            </a>
+            , and AI{" "}
+            <a
+              className="hyperlink"
               href="https://automatedauditing.ai/"
               target="_blank"
               rel="noopener noreferrer"
             >
-              automated auditing
-            </a>
-            , and{" "}
-            <a
-              className="hyperlink"
-              href="https://www.safer-ai.org/research/glm-5-2-evaluation-report"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              AI evaluations
+              auditing
             </a>
             .
           </li>
